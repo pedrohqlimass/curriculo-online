@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+img {
+  -webkit-user-drag: none;
+}
+
+/* FORMATAÇÃO - LOGIN */
+#tela_login {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#tela_login img {
+  display: block;
+  margin: 0 auto;
+  padding-bottom: 1rem;
+}
+
+figure,
+h1 {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+form {
+  text-align: center;
+}
+
+label {
+  display: inline-block;
+  width: 70px;
+}
+
+input {
+  font-size: 1.05rem;
+  border-radius: 5px;
+  border: 1px solid #cecece;
+  padding: 5px;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 250px;
+  margin-bottom: 0.6rem;
+  height: 30px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  width: 130px;
+  height: 35px;
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  background: #1D495F;
+  color: #fff;
+}
+
+input[type="submit"]:hover {
+  background: #cecece;
+  color: #1D495F;
+  font-weight: bolder;
+}
+
+input[type="reset"] {
+  background: #eb6105;
+  color: #fff;
+}
+
+input[type="reset"]:hover {
+  background: #cecece;
+  color: #eb6105;
+  font-weight: bolder;
+}
+
+/* FORMATAÇÃO - PERFIL */
+#tela_perfil {
+  width: 720px;
+  min-height: 100vh;
+  font-size: 1.25rem;
+  margin: 0 auto;
+  padding: 2rem 0;
+  color: #191919;
+}
+
+@media (max-width: 720px) {
+  #tela_perfil {
+    width: 90%;
+  }
+
+  #tela_perfil h1 {
+    font-size: 1.25rem;
+  }
+
+  .localizacao,
+  #menu_top a {
+    font-size: 0.75rem;
+  }
+}
+
+#foto_perfil {
+  width: 150px;
+  border: 5px solid #fff;
+  border-radius: 100px;
+  box-shadow: 0px 0px 5px #ccc;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+figcaption {
+  display: none;
+}
+
+header {
+  height: 350px;
+  background: #ececec;
+  border-radius: 8px;
+  box-shadow: 0px 0px 5px #ccc;
+  padding: 20px;
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #1D495F;
+}
+
+#dados {
+  margin-top: 120px;
+}
+
+blockquote {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0px 0px 2px #ccc;
+}
+
+#locais {
+  line-height: 2rem;
+  margin-top: 10px;
+  margin-left: 1.5rem;
+}
+
+.localizacao {
+  color: #222;
+}
+
+#menu_top {
+  float: right;
+}
+
+#menu_top a {
+  background: #1D495F;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 15px;
+  text-decoration: none;
+}
+
+#menu_top a:hover {
+  text-decoration: underline;
+}
+
+/* Botões usados como link em projetos e contatos */
+.menu-btn {
+  color: #1D495F;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.menu-btn:hover {
+  background-color: #1D495F;
+  color: #fff;
+}
+
+section {
+  width: 100%;
+  background: #ececec;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+article {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0px 0px 5px #ccc;
+}
+
+article h2,
+#info-contatos h2 {
+  font-size: 1.85rem;
+  margin-bottom: 1.5rem;
+}
+
+article ul,
+article ol {
+  margin-left: 1.5rem;
+}
+
+article li {
+  line-height: 2.5rem;
+}
+
+#info-contatos h3 {
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+#info-contatos p {
+  margin: 0.75rem 0 1.5rem;
+}
+
+#info-contatos a {
+  color: #1D495F;
+  text-decoration: none;
+}
+
+#info-contatos a:hover {
+  text-decoration: underline;
+}
+
+/* FORMATAÇÃO - RODAPÉ */
+#rodape {
+  margin-top: 2rem;
+  background: #f3f3f3;
+  padding: 2rem 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0px 0px 8px #ccc;
+}
+
+#menu_rodape ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+#menu_rodape a {
+  color: #1D495F;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  display: inline-block;
+  border: 2px solid transparent;
+}
+
+#menu_rodape a:hover {
+  background: #1D495F;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #333;
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  #menu_rodape a {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+}
+
+/* FORMATAÇÃO - PROJETOS */
+#tela_projetos {
+  width: 720px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem 0;
+  font-size: 1.25rem;
+  color: #191919;
+}
+
+@media (max-width: 720px) {
+  #tela_projetos {
+    width: 90%;
+  }
+}
+
+#header_projetos {
+  background: #ececec;
+  border-radius: 8px;
+  box-shadow: 0px 0px 5px #ccc;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding: 0.8rem 1rem;
+  height: auto;
+  min-height: 60px;
+}
+
+#header_projetos h1 {
+  font-size: 1.6rem;
+  color: #1D495F;
+  padding: 0;
+  margin: 0;
+  line-height: 1.3;
+}
+
+#projetos article {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0px 0px 5px #ccc;
+}
+
+#projetos h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #191919;
+}
+
+#projetos p {
+  margin-bottom: 1rem;
+  line-height: 1.6rem;
+}
+
+#projetos a {
+  color: #1D495F;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#projetos a:hover {
+  text-decoration: underline;
+}
